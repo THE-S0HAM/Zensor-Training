@@ -1,4 +1,4 @@
-package Collection;
+package collection;
 import java.util.TreeSet;
 
 public class Demo1 {

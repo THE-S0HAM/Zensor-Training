@@ -1,0 +1,13 @@
+*.zip
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+out/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
