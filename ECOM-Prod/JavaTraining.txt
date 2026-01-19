@@ -1,0 +1,24 @@
+1. Comparable Interface
+    java.lang
+    Single Sorting Sequenece
+    compareTo(o1){
+        //custom class will affect
+    }
+
+2. Comparator Interface
+    java.util
+    Multiple Sorting Sequenece
+    compare(o1, o2){
+        //custom class will not affect
+    }
+
+    
+3. If hierarchical connection is not present then INTERFACE will be better option
+It is a contract between interface and implementing class that
+all the abstract methods of interface should be impleneted by implementing class
+
+4. Frameworks in Java
+    Spring
+    Hibernate
+    Struts
+
